@@ -1,0 +1,30 @@
+{
+  "status": "completed",
+  "settings": {
+    "language": "auto",
+    "model": "large-v3",
+    "threads": 4,
+    "beam_size": 3,
+    "device": "cpu",
+    "compute_type": "int8",
+    "vad_filter": false,
+    "condition_on_previous_text": true,
+    "start": 0.0,
+    "end": null,
+    "source_type": "audio_file",
+    "audio_sha256": "dcd9e51cf4114ee1a1ab870d48841f2cb208c07d4a40267f05bd49b6132b5424",
+    "source_id": "audio-dcd9e51cf4114ee1a1ab870d",
+    "attribution": {
+      "channel": "孙富贵",
+      "channel_source": "音频文件名"
+    }
+  },
+  "title": "【频道 孙富贵】巴菲特，再见！（中高精度）",
+  "files": {
+    "txt": "https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/9a2e3b3d09966c7bb5b3658f/%E3%80%90%E9%A2%91%E9%81%93%20%E5%AD%99%E5%AF%8C%E8%B4%B5%E3%80%91%E5%B7%B4%E8%8F%B2%E7%89%B9%EF%BC%8C%E5%86%8D%E8%A7%81%EF%BC%81.txt",
+    "srt": "https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/9a2e3b3d09966c7bb5b3658f/%E3%80%90%E9%A2%91%E9%81%93%20%E5%AD%99%E5%AF%8C%E8%B4%B5%E3%80%91%E5%B7%B4%E8%8F%B2%E7%89%B9%EF%BC%8C%E5%86%8D%E8%A7%81%EF%BC%81.srt",
+    "json": "https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/9a2e3b3d09966c7bb5b3658f/%E3%80%90%E9%A2%91%E9%81%93%20%E5%AD%99%E5%AF%8C%E8%B4%B5%E3%80%91%E5%B7%B4%E8%8F%B2%E7%89%B9%EF%BC%8C%E5%86%8D%E8%A7%81%EF%BC%81.json"
+  },
+  "result_url": "https://github.com/wangshen2014-collab/youtube-transcriber-cloud/tree/transcripts/jobs/9a2e3b3d09966c7bb5b3658f",
+  "saved_at": 1796315927.6054626
+}
