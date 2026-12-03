@@ -59,6 +59,7 @@ TXT 用于阅读和交给 ChatGPT，SRT 用于时间定位，JSON 保存转录�
 | [【频道 The Diary Of A CEO】James Talarico - Here Is How They Designed The System To Keep You Poor!](catalog/7e7c57c4a931120c.md) | 合并版 1 |
 | [【频道 The Diary Of A CEO】Steve Eisman - The Man Who Predicted The Last Crash WARNS A Recession Starts If These 2 Fail!](catalog/0a826b23684741b2.md) | 合并版 1 |
 | [【频道 孙富贵】全球泡沫爆了，AI的需求被高估_中高精度](catalog/d6b458c5d21c6216.md) | 单项结果 1 |
+| [【频道 孙富贵】就业形势太差了，怎么办_](catalog/c358a20ec9eb4e18.md) | 单项结果 1 |
 | [【频道 孙富贵】巴菲特，再见！](catalog/69573f117a0e889a.md) | 单项结果 1 |
 | [【频道 孙富贵】黄仁勋出大事了：承认出轨，恋上女间谍？](catalog/5c58c8395e5f1c32.md) | 单项结果 1 |
 | [【频道 王志安】黄仁勋：中共美女间谍疑云？｜英伟达｜黄乐Alice Huang｜特朗普｜FBI｜卢比奥｜B200显卡｜王局拍案20261109](catalog/fcbb2fe6f5022cb5.md) | 单项结果 1 |
@@ -105,4 +106,4 @@ TXT 用于阅读和交给 ChatGPT，SRT 用于时间定位，JSON 保存转录�
 - [collections/视野环球财经](collections/%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F/README.md)
 - [collections/黄仁勋出轨事件](collections/%E9%BB%84%E4%BB%81%E5%8B%8B%E5%87%BA%E8%BD%A8%E4%BA%8B%E4%BB%B6/README.md)
 
-最新保存：[【频道 孙富贵】巴菲特，再见！（中高精度）](jobs/9a2e3b3d09966c7bb5b3658f/README.md)
+最新保存：[【频道 孙富贵】就业形势太差了，怎么办_（中高精度）](jobs/6cc51e791253d78c8afd96c2/README.md)

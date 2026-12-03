@@ -1,0 +1,7 @@
+# 【频道 孙富贵】就业形势太差了，怎么办_（中高精度）
+
+- [TXT](%E3%80%90%E9%A2%91%E9%81%93%20%E5%AD%99%E5%AF%8C%E8%B4%B5%E3%80%91%E5%B0%B1%E4%B8%9A%E5%BD%A2%E5%8A%BF%E5%A4%AA%E5%B7%AE%E4%BA%86%EF%BC%8C%E6%80%8E%E4%B9%88%E5%8A%9E_.txt) · [直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/6cc51e791253d78c8afd96c2/%E3%80%90%E9%A2%91%E9%81%93%20%E5%AD%99%E5%AF%8C%E8%B4%B5%E3%80%91%E5%B0%B1%E4%B8%9A%E5%BD%A2%E5%8A%BF%E5%A4%AA%E5%B7%AE%E4%BA%86%EF%BC%8C%E6%80%8E%E4%B9%88%E5%8A%9E_.txt)
+- [SRT](%E3%80%90%E9%A2%91%E9%81%93%20%E5%AD%99%E5%AF%8C%E8%B4%B5%E3%80%91%E5%B0%B1%E4%B8%9A%E5%BD%A2%E5%8A%BF%E5%A4%AA%E5%B7%AE%E4%BA%86%EF%BC%8C%E6%80%8E%E4%B9%88%E5%8A%9E_.srt) · [直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/6cc51e791253d78c8afd96c2/%E3%80%90%E9%A2%91%E9%81%93%20%E5%AD%99%E5%AF%8C%E8%B4%B5%E3%80%91%E5%B0%B1%E4%B8%9A%E5%BD%A2%E5%8A%BF%E5%A4%AA%E5%B7%AE%E4%BA%86%EF%BC%8C%E6%80%8E%E4%B9%88%E5%8A%9E_.srt)
+- [JSON](%E3%80%90%E9%A2%91%E9%81%93%20%E5%AD%99%E5%AF%8C%E8%B4%B5%E3%80%91%E5%B0%B1%E4%B8%9A%E5%BD%A2%E5%8A%BF%E5%A4%AA%E5%B7%AE%E4%BA%86%EF%BC%8C%E6%80%8E%E4%B9%88%E5%8A%9E_.json) · [直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/6cc51e791253d78c8afd96c2/%E3%80%90%E9%A2%91%E9%81%93%20%E5%AD%99%E5%AF%8C%E8%B4%B5%E3%80%91%E5%B0%B1%E4%B8%9A%E5%BD%A2%E5%8A%BF%E5%A4%AA%E5%B7%AE%E4%BA%86%EF%BC%8C%E6%80%8E%E4%B9%88%E5%8A%9E_.json)
+
+由 Codex Cloud 转录，原始音频未上传到本分支。
