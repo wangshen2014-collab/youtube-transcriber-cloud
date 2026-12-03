@@ -62,6 +62,7 @@ TXT 用于阅读和交给 ChatGPT，SRT 用于时间定位，JSON 保存转录�
 | [【频道 孙富贵】就业形势太差了，怎么办_](catalog/c358a20ec9eb4e18.md) | 单项结果 1 |
 | [【频道 孙富贵】巴菲特，再见！](catalog/69573f117a0e889a.md) | 单项结果 1 |
 | [【频道 孙富贵】黄仁勋出大事了：承认出轨，恋上女间谍？](catalog/5c58c8395e5f1c32.md) | 单项结果 1 |
+| [【频道 小岛大浪吹-非正经政经频道】【小岛浪吹】一个视频讲清楚中国的税，让你了解中国的斩杀线](catalog/be9f6b25ff80298d.md) | 单项结果 1 |
 | [【频道 王志安】黄仁勋：中共美女间谍疑云？｜英伟达｜黄乐Alice Huang｜特朗普｜FBI｜卢比奥｜B200显卡｜王局拍案20261109](catalog/fcbb2fe6f5022cb5.md) | 单项结果 1 |
 | [【频道 老汤美股财经】芯片股大崩盘_还能涨回去吗_抄底机会or陷阱_高精度](catalog/d070045fdf27969f.md) | 单项结果 1 |
 | [【频道 视野环球财经】美股 半导体打爆，还能玩吗？AMZN、MSFT为何大涨？NVDA、TSM、GOOG、ISRG持仓计划！](catalog/544559d16c0634ad.md) | 单项结果 1 |
@@ -106,4 +107,4 @@ TXT 用于阅读和交给 ChatGPT，SRT 用于时间定位，JSON 保存转录�
 - [collections/视野环球财经](collections/%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F/README.md)
 - [collections/黄仁勋出轨事件](collections/%E9%BB%84%E4%BB%81%E5%8B%8B%E5%87%BA%E8%BD%A8%E4%BA%8B%E4%BB%B6/README.md)
 
-最新保存：[【频道 孙富贵】就业形势太差了，怎么办_（中高精度）](jobs/6cc51e791253d78c8afd96c2/README.md)
+最新保存：[【频道 小岛大浪吹-非正经政经频道】【小岛浪吹】一个视频讲清楚中国的税，让你了解中国的斩杀线（中高精度）](jobs/1f04b840ca1cf3e70d49e135/README.md)

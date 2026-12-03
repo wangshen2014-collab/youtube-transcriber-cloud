@@ -1,0 +1,30 @@
+{
+  "status": "completed",
+  "settings": {
+    "language": "auto",
+    "model": "large-v3",
+    "threads": 4,
+    "beam_size": 3,
+    "device": "cpu",
+    "compute_type": "int8",
+    "vad_filter": false,
+    "condition_on_previous_text": true,
+    "start": 0.0,
+    "end": null,
+    "source_type": "audio_file",
+    "audio_sha256": "00c972d43727433c0abc4d0ecbceffee09ce9183841e870e041c0c78a1e637d2",
+    "source_id": "audio-00c972d43727433c0abc4d0e",
+    "attribution": {
+      "channel": "小岛大浪吹-非正经政经频道",
+      "channel_source": "音频文件名"
+    }
+  },
+  "title": "【频道 小岛大浪吹-非正经政经频道】【小岛浪吹】一个视频讲清楚中国的税，让你了解中国的斩杀线（中高精度）",
+  "files": {
+    "txt": "https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/1f04b840ca1cf3e70d49e135/%E3%80%90%E9%A2%91%E9%81%93%20%E5%B0%8F%E5%B2%9B%E5%A4%A7%E6%B5%AA%E5%90%B9-%E9%9D%9E%E6%AD%A3%E7%BB%8F%E6%94%BF%E7%BB%8F%E9%A2%91%E9%81%93%E3%80%91%E3%80%90%E5%B0%8F%E5%B2%9B%E6%B5%AA%E5%90%B9%E3%80%91%E4%B8%80%E4%B8%AA%E8%A7%86%E9%A2%91%E8%AE%B2%E6%B8%85%E6%A5%9A%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%A8%8E%EF%BC%8C%E8%AE%A9%E4%BD%A0%E4%BA%86%E8%A7%A3%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%A9%E6%9D%80%E7%BA%BF.txt",
+    "srt": "https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/1f04b840ca1cf3e70d49e135/%E3%80%90%E9%A2%91%E9%81%93%20%E5%B0%8F%E5%B2%9B%E5%A4%A7%E6%B5%AA%E5%90%B9-%E9%9D%9E%E6%AD%A3%E7%BB%8F%E6%94%BF%E7%BB%8F%E9%A2%91%E9%81%93%E3%80%91%E3%80%90%E5%B0%8F%E5%B2%9B%E6%B5%AA%E5%90%B9%E3%80%91%E4%B8%80%E4%B8%AA%E8%A7%86%E9%A2%91%E8%AE%B2%E6%B8%85%E6%A5%9A%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%A8%8E%EF%BC%8C%E8%AE%A9%E4%BD%A0%E4%BA%86%E8%A7%A3%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%A9%E6%9D%80%E7%BA%BF.srt",
+    "json": "https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/1f04b840ca1cf3e70d49e135/%E3%80%90%E9%A2%91%E9%81%93%20%E5%B0%8F%E5%B2%9B%E5%A4%A7%E6%B5%AA%E5%90%B9-%E9%9D%9E%E6%AD%A3%E7%BB%8F%E6%94%BF%E7%BB%8F%E9%A2%91%E9%81%93%E3%80%91%E3%80%90%E5%B0%8F%E5%B2%9B%E6%B5%AA%E5%90%B9%E3%80%91%E4%B8%80%E4%B8%AA%E8%A7%86%E9%A2%91%E8%AE%B2%E6%B8%85%E6%A5%9A%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%A8%8E%EF%BC%8C%E8%AE%A9%E4%BD%A0%E4%BA%86%E8%A7%A3%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%A9%E6%9D%80%E7%BA%BF.json"
+  },
+  "result_url": "https://github.com/wangshen2014-collab/youtube-transcriber-cloud/tree/transcripts/jobs/1f04b840ca1cf3e70d49e135",
+  "saved_at": 1796317738.8186204
+}
