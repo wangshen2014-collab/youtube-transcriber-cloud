@@ -1,5 +1,14 @@
 # 视野环球财经
 
+<!-- finance-high-7e3e6d48bbb2c5d314973292:start -->
+## 2026-12-04｜高精度｜2018反弹陷阱、OpenAI降速与JPM资本支出前景
+
+日期依据为片头美东时间口播（2026年12月4日）。large-v3、beam 5，完整转录并局部复核财经术语、数字与交易表述。
+
+[TXT 直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/collections/%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F/2026-12-04_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_2018%E5%8F%8D%E5%BC%B9%E9%99%B7%E9%98%B1_OpenAI_JPM_NVDA.txt) · [SRT 直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/collections/%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F/2026-12-04_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_2018%E5%8F%8D%E5%BC%B9%E9%99%B7%E9%98%B1_OpenAI_JPM_NVDA.srt) · [JSON 直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/collections/%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F/2026-12-04_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_2018%E5%8F%8D%E5%BC%B9%E9%99%B7%E9%98%B1_OpenAI_JPM_NVDA.json)
+
+<!-- finance-high-7e3e6d48bbb2c5d314973292:end -->
+
 <!-- finance-high-ccbe332ede84ebd7aacee547:start -->
 ## 2026-12-09｜高精度｜沃什放鹰、NVDA 10-Q与AMZN、MSFT监管消息
 
