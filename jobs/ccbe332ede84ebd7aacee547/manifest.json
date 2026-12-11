@@ -1,0 +1,30 @@
+{
+  "status": "completed",
+  "settings": {
+    "language": "auto",
+    "model": "large-v3",
+    "threads": 4,
+    "beam_size": 5,
+    "device": "cpu",
+    "compute_type": "int8",
+    "vad_filter": false,
+    "condition_on_previous_text": true,
+    "start": 0.0,
+    "end": null,
+    "source_type": "audio_file",
+    "audio_sha256": "6bc90b12fd90e3a448435d29eccadd8a98eb7ba82955f333b5d02c3dc5576b09",
+    "source_id": "audio-6bc90b12fd90e3a448435d29",
+    "attribution": {
+      "channel": "视野环球财经",
+      "channel_source": "音频文件名"
+    }
+  },
+  "title": "2026-12-09｜高精度｜沃什放鹰、NVDA 10-Q与AMZN、MSFT监管消息",
+  "files": {
+    "txt": "https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/ccbe332ede84ebd7aacee547/2026-12-09_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E6%B2%83%E4%BB%80%E6%94%BE%E9%B9%B0_NVDA_10Q_AMZN_MSFT.txt",
+    "srt": "https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/ccbe332ede84ebd7aacee547/2026-12-09_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E6%B2%83%E4%BB%80%E6%94%BE%E9%B9%B0_NVDA_10Q_AMZN_MSFT.srt",
+    "json": "https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/ccbe332ede84ebd7aacee547/2026-12-09_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E6%B2%83%E4%BB%80%E6%94%BE%E9%B9%B0_NVDA_10Q_AMZN_MSFT.json"
+  },
+  "result_url": "https://github.com/wangshen2014-collab/youtube-transcriber-cloud/tree/transcripts/jobs/ccbe332ede84ebd7aacee547",
+  "saved_at": 1796962862.7643774
+}

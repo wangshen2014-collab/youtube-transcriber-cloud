@@ -1,0 +1,7 @@
+# 2026-12-09｜高精度｜沃什放鹰、NVDA 10-Q与AMZN、MSFT监管消息
+
+- [TXT](2026-12-09_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E6%B2%83%E4%BB%80%E6%94%BE%E9%B9%B0_NVDA_10Q_AMZN_MSFT.txt) · [直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/ccbe332ede84ebd7aacee547/2026-12-09_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E6%B2%83%E4%BB%80%E6%94%BE%E9%B9%B0_NVDA_10Q_AMZN_MSFT.txt)
+- [SRT](2026-12-09_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E6%B2%83%E4%BB%80%E6%94%BE%E9%B9%B0_NVDA_10Q_AMZN_MSFT.srt) · [直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/ccbe332ede84ebd7aacee547/2026-12-09_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E6%B2%83%E4%BB%80%E6%94%BE%E9%B9%B0_NVDA_10Q_AMZN_MSFT.srt)
+- [JSON](2026-12-09_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E6%B2%83%E4%BB%80%E6%94%BE%E9%B9%B0_NVDA_10Q_AMZN_MSFT.json) · [直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/ccbe332ede84ebd7aacee547/2026-12-09_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E6%B2%83%E4%BB%80%E6%94%BE%E9%B9%B0_NVDA_10Q_AMZN_MSFT.json)
+
+由 Codex Cloud 转录，原始音频未上传到本分支。
