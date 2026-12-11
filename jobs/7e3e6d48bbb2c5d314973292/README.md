@@ -1,0 +1,7 @@
+# 2026-12-04｜高精度｜2018反弹陷阱、OpenAI降速与JPM资本支出前景
+
+- [TXT](2026-12-04_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_2018%E5%8F%8D%E5%BC%B9%E9%99%B7%E9%98%B1_OpenAI_JPM_NVDA.txt) · [直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/7e3e6d48bbb2c5d314973292/2026-12-04_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_2018%E5%8F%8D%E5%BC%B9%E9%99%B7%E9%98%B1_OpenAI_JPM_NVDA.txt)
+- [SRT](2026-12-04_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_2018%E5%8F%8D%E5%BC%B9%E9%99%B7%E9%98%B1_OpenAI_JPM_NVDA.srt) · [直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/7e3e6d48bbb2c5d314973292/2026-12-04_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_2018%E5%8F%8D%E5%BC%B9%E9%99%B7%E9%98%B1_OpenAI_JPM_NVDA.srt)
+- [JSON](2026-12-04_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_2018%E5%8F%8D%E5%BC%B9%E9%99%B7%E9%98%B1_OpenAI_JPM_NVDA.json) · [直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/jobs/7e3e6d48bbb2c5d314973292/2026-12-04_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_2018%E5%8F%8D%E5%BC%B9%E9%99%B7%E9%98%B1_OpenAI_JPM_NVDA.json)
+
+由 Codex Cloud 转录，原始音频未上传到本分支。
