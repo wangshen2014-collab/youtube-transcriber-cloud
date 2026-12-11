@@ -1,5 +1,14 @@
 # 视野环球财经
 
+<!-- finance-high-c177b1df23064802274669fe:start -->
+## 2026-12-10｜高精度｜美股全线溃败，后市看法
+
+日期依据为片头美东时间口播（2026年12月10日）。large-v3、beam 5，完整转录并局部复核财经术语、数字与交易表述。
+
+[TXT 直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/collections/%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F/2026-12-10_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E5%85%A8%E7%BA%BF%E6%BA%83%E8%B4%A5%E4%B8%8E%E5%90%8E%E5%B8%82.txt) · [SRT 直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/collections/%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F/2026-12-10_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E5%85%A8%E7%BA%BF%E6%BA%83%E8%B4%A5%E4%B8%8E%E5%90%8E%E5%B8%82.srt) · [JSON 直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/collections/%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F/2026-12-10_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E5%85%A8%E7%BA%BF%E6%BA%83%E8%B4%A5%E4%B8%8E%E5%90%8E%E5%B8%82.json)
+
+<!-- finance-high-c177b1df23064802274669fe:end -->
+
 <!-- finance-selloff-high-20261120:start -->
 ## 2026-11-20｜高精度｜踩踏暴跌、好坏消息与后市判断
 
