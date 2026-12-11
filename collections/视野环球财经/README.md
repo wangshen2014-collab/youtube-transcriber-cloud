@@ -1,5 +1,14 @@
 # 视野环球财经
 
+<!-- finance-high-ccbe332ede84ebd7aacee547:start -->
+## 2026-12-09｜高精度｜沃什放鹰、NVDA 10-Q与AMZN、MSFT监管消息
+
+日期依据为片头美东时间口播（2026年12月9日）。large-v3、beam 5，完整转录并局部复核财经术语、数字与交易表述。
+
+[TXT 直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/collections/%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F/2026-12-09_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E6%B2%83%E4%BB%80%E6%94%BE%E9%B9%B0_NVDA_10Q_AMZN_MSFT.txt) · [SRT 直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/collections/%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F/2026-12-09_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E6%B2%83%E4%BB%80%E6%94%BE%E9%B9%B0_NVDA_10Q_AMZN_MSFT.srt) · [JSON 直接下载](https://raw.githubusercontent.com/wangshen2014-collab/youtube-transcriber-cloud/transcripts/collections/%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F/2026-12-09_%E8%A7%86%E9%87%8E%E7%8E%AF%E7%90%83%E8%B4%A2%E7%BB%8F_%E9%AB%98%E7%B2%BE%E5%BA%A6_%E6%B2%83%E4%BB%80%E6%94%BE%E9%B9%B0_NVDA_10Q_AMZN_MSFT.json)
+
+<!-- finance-high-ccbe332ede84ebd7aacee547:end -->
+
 <!-- finance-high-c177b1df23064802274669fe:start -->
 ## 2026-12-10｜高精度｜美股全线溃败，后市看法
 
